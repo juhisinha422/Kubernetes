@@ -1,0 +1,22 @@
+𝗞𝘂𝗯𝗲𝗿𝗻𝗲𝘁𝗲𝘀 𝗶𝗻 𝗣𝗹𝗮𝗶𝗻 𝗘𝗻𝗴𝗹𝗶𝘀𝗵
+
+
+Here’s the cluster explained without the buzzwords:
+
+𝗣𝗼𝗱 -> The smallest unit. One or more containers running together.
+𝗗𝗲𝗽𝗹𝗼𝘆𝗺𝗲𝗻𝘁 -> Keeps the right number of Pods running and updates them safely.
+𝗦𝘁𝗮𝘁𝗲𝗳𝘂𝗹𝗦𝗲𝘁 -> Like Deployment, but for apps that need a stable identity (databases).
+
+𝗗𝗮𝗲𝗺𝗼𝗻𝗦𝗲𝘁 -> Runs a Pod on every node (great for logging or monitoring agents).
+𝗦𝗲𝗿𝘃𝗶𝗰𝗲 -> Gives Pods a stable address and load balances traffic.
+𝗜𝗻𝗴𝗿𝗲𝘀𝘀 -> The HTTP/HTTPS entry point for your apps.
+
+𝗖𝗼𝗻𝗳𝗶𝗴𝗠𝗮𝗽 -> Configuration that isn’t sensitive.
+𝗦𝗲𝗰𝗿𝗲𝘁 -> Sensitive data like tokens, passwords, certificates.
+𝗡𝗮𝗺𝗲𝘀𝗽𝗮𝗰𝗲 -> A way to organize and isolate resources.
+
+𝗡𝗼𝗱𝗲 -> The machine that runs your Pods.
+𝗖𝗼𝗻𝘁𝗿𝗼𝗹 𝗣𝗹𝗮𝗻𝗲 -> The brain that schedules workloads and maintains cluster state.
+𝗥𝗕𝗔𝗖 -> Permissions and access control.
+
+That’s Kubernetes.
