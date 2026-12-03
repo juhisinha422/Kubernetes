@@ -1,0 +1,18 @@
+Kubernetes in Plain English:
+
+• Pod → the smallest running app unit
+• Deployment → keeps your app running always
+• Service → gives stable access to Pods
+• Ingress → routes external traffic to apps
+• Namespace → separates teams/environments
+• ConfigMap → app configuration storage
+• Secret → stores sensitive data securely
+• Volume → persistent storage for containers
+• Node → the machine running workloads
+• Cluster → group of nodes managed together
+• kube-apiserver → brain entry point of Kubernetes
+• Scheduler → decides where Pods should run
+• kubelet → worker agent on every node
+• ReplicaSet → maintains desired Pod count
+• HPA → auto-scales apps based on load
+• DaemonSet → runs one Pod on every node
