@@ -1,0 +1,9 @@
+Kubernetes Without Confusion 🔥 
+
+1. Pods (how they live & die)
+2. Networking (CNI, DNS, service flow)
+3. Deployments (updates without downtime)
+4. Services (how traffic reaches pods)
+5. Configs (ConfigMap + Secrets usage)
+6. Resources (CPU/memory realities)
+7. Debugging (events > guessing)
