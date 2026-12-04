@@ -1,0 +1,29 @@
+Kubernetes Simple Learning Path
+
+Linux basics
+↓
+Containers (Docker)
+↓
+Kubernetes architecture
+↓
+Pods → ReplicaSets → Deployments
+↓
+Services → Ingress
+↓
+ConfigMaps → Secrets
+↓
+Resource requests → limits
+↓
+Scaling (HPA)
+↓
+Storage (Volumes → PV → PVC)
+↓
+RBAC & security basics
+↓
+Monitoring & logging
+↓
+Helm → GitOps
+↓
+Cloud Kubernetes (EKS / GKE / AKS)
+↓
+Troubleshooting
