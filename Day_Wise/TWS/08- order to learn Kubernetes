@@ -1,0 +1,11 @@
+Best order to learn Kubernetes 
+
+1 - Start with Docker Desktop or kind
+learn basics (pods, services, deployments)
+
+2 - Then move to kubeadm
+understand how Kubernetes really works (control plane, networking, troubleshooting)
+
+3 - Finally go to managed clusters:
+EKS / AKS/ GKE
+real production experience
