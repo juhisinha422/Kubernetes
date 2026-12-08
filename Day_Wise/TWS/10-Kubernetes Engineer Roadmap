@@ -1,0 +1,120 @@
+📂 Kubernetes Engineer Roadmap
+ ├─ 📂 Foundations (START HERE)
+ │   ├─ 📂 Linux Fundamentals
+ │   │   ├─ Processes & PID
+ │   │   ├─ Signals
+ │   │   ├─ File systems & inodes
+ │   │   ├─ Users, groups & permissions
+ │   │   ├─ Networking(TCP/IP, ports, DNS)
+ │   │   └─ cgroups & namespaces
+ │   │
+ │   ├─ 📂 Containers
+ │   │   ├─ What containers really are
+ │   │   ├─ Containers vs VMs
+ │   │   ├─ Docker architecture
+ │   │   ├─ Images, layers & registries
+ │   │   └─ Container networking basics
+ │   │
+ │   ├─ 📂 YAML & CLI
+ │   │   ├─ YAML structure & indentation
+ │   │   ├─ kubectl basics
+ │   │   ├─ Imperative vs Declarative
+ │   │   └─ Reading manifests confidently
+ │   │
+ │   └─ 📂 Why Kubernetes?
+ │       ├─ Scheduling problem
+ │       ├─ Scaling problem
+ │       ├─ Self-healing systems
+ │       └─ Desired state management
+ │
+ ├─ 📂 Core Kubernetes
+ │   ├─ 📂 Architecture
+ │   │   ├─ Control Plane components
+ │   │   ├─ Worker Nodes
+ │   │   ├─ API Server
+ │   │   ├─ Scheduler
+ │   │   └─ etcd basics
+ │   │
+ │   ├─ 📂 Core Workloads
+ │   │   ├─ Pod
+ │   │   ├─ ReplicaSet
+ │   │   ├─ Deployment
+ │   │   ├─ StatefulSet
+ │   │   └─ DaemonSet
+ │   │
+ │   ├─ 📂 Configuration
+ │   │   ├─ ConfigMaps
+ │   │   ├─ Secrets
+ │   │   └─ Environment variables
+ │   │
+ │   └─ 📂 Services & Networking
+ │       ├─ ClusterIP
+ │       ├─ NodePort
+ │       ├─ LoadBalancer
+ │       ├─ Ingress basics
+ │       └─ DNS inside cluster
+ │
+ ├─ 📂 Storage & Scheduling
+ │   ├─ 📂 Storage
+ │   │   ├─ Volumes
+ │   │   ├─ PersistentVolume (PV)
+ │   │   ├─ PersistentVolumeClaim (PVC)
+ │   │   └─ StorageClasses
+ │   │
+ │   ├─ 📂 Resource Management
+ │   │   ├─ Requests & Limits
+ │   │   ├─ Resource Quotas
+ │   │   └─ LimitRanges
+ │   │
+ │   └─ 📂 Advanced Scheduling
+ │       ├─ Node Selectors
+ │       ├─ Node Affinity
+ │       ├─ Taints & Tolerations
+ │       └─ Pod Anti-Affinity
+ │
+ ├─ 📂 Security
+ │   ├─ 📂 Access Control
+ │   │   ├─ RBAC
+ │   │   ├─ Roles vs ClusterRoles
+ │   │   ├─ Service Accounts
+ │   │   └─ Principle of Least Privilege
+ │   │
+ │   ├─ 📂 Pod Security
+ │   │   ├─ Security Context
+ │   │   ├─ Pod Security Standards
+ │   │   └─ Image security basics
+ │   │
+ │   └─ 📂 Network Security
+ │       ├─ Network Policies
+ │       ├─ Internal-only services
+ │       └─ mTLS concepts
+ │
+ ├─ 📂 Advanced Kubernetes
+ │   ├─ 📂 Helm
+ │   │   ├─ Charts
+ │   │   ├─ Values
+ │   │   └─ Releases
+ │   │
+ │   ├─ 📂 Autoscaling
+ │   │   ├─ HPA
+ │   │   ├─ VPA
+ │   │   └─ Cluster Autoscaler
+ │   │
+ │   ├─ 📂 Observability
+ │   │   ├─ Logs
+ │   │   ├─ Metrics
+ │   │   ├─ Traces
+ │   │   └─ Debugging live systems
+ │   │
+ │   └─ 📂 Troubleshooting
+ │       ├─ CrashLoopBackOff
+ │       ├─ OOMKilled
+ │       ├─ Pending Pods
+ │       └─ Networking failures
+ │
+ ├─ 📂 Production & Platform Engineering
+ │   ├─ 📂 CI/CD
+ │   │   ├─ GitOps concepts
+ │   │   ├─ Deployment strategies
+ │   │   ├─ Rollbacks
+            └─ Progressive delivery
